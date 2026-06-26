@@ -1,0 +1,15 @@
+body{font-family:Arial;margin:0;text-align:center;background:linear-gradient(#fffaf0,#f6e2a8);color:#5a4210}
+.screen{display:none;min-height:100vh;justify-content:center;align-items:center;flex-direction:column;padding:20px}
+.active{display:flex}
+#countdown{font-size:90px;color:gold}
+img{
+width:350px;
+max-width:90%;
+height:500px;
+object-fit:cover;
+border:8px solid gold;
+border-radius:20px;
+box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+button{padding:12px 20px;margin:8px;border:none;border-radius:30px;background:gold;font-weight:bold;cursor:pointer}
+.letter{background:white;max-width:900px;padding:25px;border-radius:20px;border:3px solid gold;text-align:left;line-height:1.8}
